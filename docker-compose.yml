@@ -1,0 +1,9 @@
+services:
+  bfl-eu-proxy:
+    build: .
+    container_name: bfl-eu-proxy
+    restart: unless-stopped
+    ports:
+      - "4000:4000"
+    env_file:
+      - .env
