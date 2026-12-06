@@ -4,6 +4,10 @@ A lightweight FastAPI proxy that exposes **Black Forest Labs (BFL)** image gener
 
 All requests are strictly routed through Black Forest Labs' dedicated European cluster (`https://api.eu.bfl.ai/v1`).
 
+## AI Disclaimer
+
+This project was created with AI assistance and has been successfully tested for personal use cases.
+
 ## Features
 
 - **Strict European Routing:** Connects exclusively to `https://api.eu.bfl.ai/v1` so image payloads remain on European servers.
