@@ -6,7 +6,7 @@ All requests are strictly routed through Black Forest Labs' dedicated European c
 
 ## AI Disclaimer
 
-This project was created with AI assistance and has been successfully tested for personal use cases.
+This project was created with AI assistance and has been successfully tested for personal use.
 
 ## Features
 
